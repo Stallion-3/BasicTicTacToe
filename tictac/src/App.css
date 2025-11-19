@@ -1,0 +1,14 @@
+.game-x-o{
+  height: 60px;
+  width:60px;
+} 
+.game-board{
+  display:flex;
+
+}
+body{
+  margin-top:15%;
+  display: flex; justify-content: center;
+  align-items: center;
+  background-color:darkgray;
+}
